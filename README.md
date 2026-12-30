@@ -2,7 +2,7 @@
 
 # Sessão — Buscador de Filmes
 
-[![Testes](https://github.com/NullVulp/movie-search/actions/workflows/testes.yml/badge.svg)](https://github.com/NullVulp/movie-search/actions/workflows/testes.yml)
+[![Testes](https://github.com/CodeWhispering/movie-search/actions/workflows/testes.yml/badge.svg)](https://github.com/CodeWhispering/movie-search/actions/workflows/testes.yml)
 
 Buscador de filmes em **React** com dados do **TMDB** acessados por um **proxy Node.js** próprio: o token da API fica no servidor e nunca chega ao navegador. Busca, filmes em alta, gêneros, detalhes com elenco, **classificação indicativa brasileira**, trailer, **onde assistir no Brasil** e uma lista pessoal.
 
@@ -76,7 +76,7 @@ O `.env` está no `.gitignore`. Nunca coloque o token em código do front-end: t
 Requisitos: **Node.js 20+** e npm.
 
 ```bash
-git clone https://github.com/NullVulp/movie-search.git
+git clone https://github.com/CodeWhispering/movie-search.git
 cd movie-search
 npm install
 npm run dev      # servidor (3004) + Vite (5173) juntos — abra http://localhost:5173

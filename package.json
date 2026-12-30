@@ -4,7 +4,7 @@
   "description": "Buscador de filmes em React com dados do TMDB via proxy Node (o token fica no servidor): busca, em alta, gêneros, detalhes com elenco, classificação indicativa, trailer, onde assistir no Brasil e lista pessoal.",
   "type": "module",
   "private": true,
-  "author": "NullVulp",
+  "author": "CodeWhispering",
   "license": "MIT",
   "scripts": {
     "dev": "node scripts/dev.js",
