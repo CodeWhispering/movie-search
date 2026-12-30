@@ -1,0 +1,229 @@
+{
+ "adult": false,
+ "backdrop_path": "/bd598.jpg",
+ "genre_ids": [
+  18,
+  80
+ ],
+ "id": 598,
+ "original_language": "pt",
+ "original_title": "Cidade de Deus",
+ "overview": "Buscapé cresce numa favela do Rio de Janeiro entre os anos 60 e 80 e encontra na fotografia um caminho diferente do crime que domina a vizinhança.",
+ "popularity": 100.0,
+ "poster_path": "/p598.jpg",
+ "release_date": "2002-08-30",
+ "title": "Cidade de Deus",
+ "video": false,
+ "vote_average": 8.4,
+ "vote_count": 7900,
+ "genres": [
+  {
+   "id": 18,
+   "name": "Drama"
+  },
+  {
+   "id": 80,
+   "name": "Crime"
+  }
+ ],
+ "runtime": 130,
+ "tagline": "",
+ "status": "Released",
+ "imdb_id": "tt0317248",
+ "homepage": "",
+ "budget": 3300000,
+ "revenue": 30600000,
+ "credits": {
+  "cast": [
+   {
+    "id": 8590,
+    "name": "Alexandre Rodrigues",
+    "character": "Buscapé",
+    "order": 0,
+    "profile_path": "/c0.jpg"
+   },
+   {
+    "id": 8591,
+    "name": "Leandro Firmino",
+    "character": "Zé Pequeno",
+    "order": 1,
+    "profile_path": "/c1.jpg"
+   },
+   {
+    "id": 8592,
+    "name": "Phellipe Haagensen",
+    "character": "Bené",
+    "order": 2,
+    "profile_path": "/c2.jpg"
+   },
+   {
+    "id": 8593,
+    "name": "Douglas Silva",
+    "character": "Dadinho",
+    "order": 3,
+    "profile_path": "/c3.jpg"
+   },
+   {
+    "id": 8594,
+    "name": "Jonathan Haagensen",
+    "character": "Cabeleira",
+    "order": 4,
+    "profile_path": "/c4.jpg"
+   },
+   {
+    "id": 8595,
+    "name": "Matheus Nachtergaele",
+    "character": "Sandro Cenoura",
+    "order": 5,
+    "profile_path": "/c5.jpg"
+   },
+   {
+    "id": 8596,
+    "name": "Seu Jorge",
+    "character": "Mané Galinha",
+    "order": 6,
+    "profile_path": null
+   },
+   {
+    "id": 8597,
+    "name": "Alice Braga",
+    "character": "Angélica",
+    "order": 7,
+    "profile_path": null
+   }
+  ],
+  "crew": [
+   {
+    "id": 8600,
+    "name": "Fernando Meirelles",
+    "job": "Director",
+    "department": "Directing"
+   },
+   {
+    "id": 8601,
+    "name": "Kátia Lund",
+    "job": "Director",
+    "department": "Directing"
+   },
+   {
+    "id": 8602,
+    "name": "Bráulio Mantovani",
+    "job": "Screenplay",
+    "department": "Writing"
+   },
+   {
+    "id": 8603,
+    "name": "César Charlone",
+    "job": "Director of Photography",
+    "department": "Camera"
+   }
+  ]
+ },
+ "videos": {
+  "results": [
+   {
+    "iso_639_1": "en",
+    "name": "City of God - Trailer",
+    "key": "exemploEN01",
+    "site": "YouTube",
+    "type": "Trailer",
+    "official": true
+   },
+   {
+    "iso_639_1": "pt",
+    "name": "Cidade de Deus | Trailer",
+    "key": "exemploPT01",
+    "site": "YouTube",
+    "type": "Trailer",
+    "official": false
+   },
+   {
+    "iso_639_1": "pt",
+    "name": "Bastidores",
+    "key": "exemploBT01",
+    "site": "YouTube",
+    "type": "Featurette",
+    "official": true
+   }
+  ]
+ },
+ "release_dates": {
+  "results": [
+   {
+    "iso_3166_1": "US",
+    "release_dates": [
+     {
+      "certification": "R",
+      "type": 3,
+      "release_date": "2003-01-17T00:00:00.000Z",
+      "note": ""
+     }
+    ]
+   },
+   {
+    "iso_3166_1": "BR",
+    "release_dates": [
+     {
+      "certification": "",
+      "type": 1,
+      "release_date": "2002-05-18T00:00:00.000Z",
+      "note": "Cannes"
+     },
+     {
+      "certification": "16",
+      "type": 3,
+      "release_date": "2002-08-30T00:00:00.000Z",
+      "note": ""
+     }
+    ]
+   }
+  ]
+ },
+ "watch/providers": {
+  "results": {
+   "BR": {
+    "link": "https://www.themoviedb.org/movie/598-cidade-de-deus/watch?locale=BR",
+    "flatrate": [
+     {
+      "logo_path": "/l1.jpg",
+      "provider_id": 8,
+      "provider_name": "Netflix",
+      "display_priority": 2
+     },
+     {
+      "logo_path": "/l2.jpg",
+      "provider_id": 307,
+      "provider_name": "Globoplay",
+      "display_priority": 1
+     }
+    ],
+    "rent": [
+     {
+      "logo_path": "/l3.jpg",
+      "provider_id": 2,
+      "provider_name": "Apple TV",
+      "display_priority": 4
+     }
+    ],
+    "buy": [
+     {
+      "logo_path": "/l3.jpg",
+      "provider_id": 2,
+      "provider_name": "Apple TV",
+      "display_priority": 4
+     },
+     {
+      "logo_path": "/l4.jpg",
+      "provider_id": 3,
+      "provider_name": "Google Play Filmes",
+      "display_priority": 5
+     }
+    ]
+   },
+   "US": {
+    "link": "x",
+    "flatrate": []
+   }
+  }
+ }
+}
